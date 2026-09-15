@@ -4,6 +4,7 @@ I’m **Danniel**, a **Software Developer** focused on building well-crafted pro
 
 ## Working On:
 - 📱 [Decido](https://emojipedia.org/mobile-phone): a helper app for board game group to vote and pick which board game to play. Built using SwiftUI with GameKit to connect one player to others
+- ☑️ [HabitTracker](https://github.com/Ang-Danniel/habit-tracker-presentation-layer): an example of modular architecture combining UIKit and SwiftUI for the UI.
 
 ## Past Projects
 - 🥭 [Chain-Go](https://github.com/tariot-repositories/tariot-ios): a cold chain monitoring application built using SwiftUI
