@@ -3,7 +3,8 @@
 I’m **Danniel**, a **Software Developer** focused on building well-crafted products. My main purpose right now is to be iOS Development and it's one of main reason why I love Swift Programming Language. The design is clean and well thought-out, with a unique yet efficient way of dealing with problems like memory management and concurrency.
 
 ## Working On:
-- 📱 [Decido](https://emojipedia.org/mobile-phone): a helper app for board game group to vote and pick which board game to play. Built using SwiftUI with GameKit to connect one player to others
+- 🏠 [Temaram](https://github.com/Ang-Danniel/Temaram-App): An application that allows you to orchestrate smart home devices through Apple HomeKit and other protocols.
+- 📱 [Decido](https://github.com/pencinta-meja/bg-picker-fe): a helper app for board game group to vote and pick which board game to play. Built using SwiftUI with GameKit to connect one player to others
 - ☑️ [HabitTracker](https://github.com/Ang-Danniel/habit-tracker-presentation-layer): an example of modular architecture combining UIKit and SwiftUI for the UI.
 
 ## Past Projects
