@@ -14,6 +14,11 @@ I'm **Danniel**, a Computer Science student at Universitas Indonesia and a Junio
 - ☑️ [HabitTracker](https://github.com/Ang-Danniel/habit-tracker-presentation-layer): Learning modular architecture by combining UIKit and SwiftUI in the UI layer.
 - ✏️ [Notes App](https://github.com/Ang-Danniel/project-flutter-notes-app): A simple notes app built to learn Flutter and Dart.
 
+## 🏆 Competitive Programming
+- **ICPC Asia Jakarta Regional:** Qualified 3 times (2023, 2024, 2025), top 40 out of ~700 teams
+- **OSN Informatika 2023:** Bronze Medal, 26th nationally
+- **Codeforces:** [CodeBugs](https://codeforces.com/profile/CodeBugs), max rating: specialist, 1461
+
 ## Skills
 - **Languages:** Proficient in Swift · Experienced with Java, Python, Dart, C++ · Familiar with JavaScript, TypeScript, Go, Scala, Haskell
 - **iOS:** SwiftUI, SwiftData, Combine, WidgetKit, GameKit, Swift Testing, UIKit (learning)
